@@ -1,0 +1,14 @@
+D:\project\ConsoleApp15\ConsoleApp15\bin\Debug\net8.0\ConsoleApp15.exe
+D:\project\ConsoleApp15\ConsoleApp15\bin\Debug\net8.0\ConsoleApp15.deps.json
+D:\project\ConsoleApp15\ConsoleApp15\bin\Debug\net8.0\ConsoleApp15.runtimeconfig.json
+D:\project\ConsoleApp15\ConsoleApp15\bin\Debug\net8.0\ConsoleApp15.dll
+D:\project\ConsoleApp15\ConsoleApp15\bin\Debug\net8.0\ConsoleApp15.pdb
+D:\project\ConsoleApp15\ConsoleApp15\obj\Debug\net8.0\ConsoleApp15.GeneratedMSBuildEditorConfig.editorconfig
+D:\project\ConsoleApp15\ConsoleApp15\obj\Debug\net8.0\ConsoleApp15.AssemblyInfoInputs.cache
+D:\project\ConsoleApp15\ConsoleApp15\obj\Debug\net8.0\ConsoleApp15.AssemblyInfo.cs
+D:\project\ConsoleApp15\ConsoleApp15\obj\Debug\net8.0\ConsoleApp15.csproj.CoreCompileInputs.cache
+D:\project\ConsoleApp15\ConsoleApp15\obj\Debug\net8.0\ConsoleApp15.dll
+D:\project\ConsoleApp15\ConsoleApp15\obj\Debug\net8.0\refint\ConsoleApp15.dll
+D:\project\ConsoleApp15\ConsoleApp15\obj\Debug\net8.0\ConsoleApp15.pdb
+D:\project\ConsoleApp15\ConsoleApp15\obj\Debug\net8.0\ConsoleApp15.genruntimeconfig.cache
+D:\project\ConsoleApp15\ConsoleApp15\obj\Debug\net8.0\ref\ConsoleApp15.dll

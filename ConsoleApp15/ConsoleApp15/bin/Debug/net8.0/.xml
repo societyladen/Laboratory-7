@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfToy xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Toy>
+    <Name>Кукла</Name>
+    <Price>1497</Price>
+    <MinAge>8</MinAge>
+    <MaxAge>13</MaxAge>
+  </Toy>
+  <Toy>
+    <Name>Конструктор</Name>
+    <Price>113</Price>
+    <MinAge>4</MinAge>
+    <MaxAge>5</MaxAge>
+  </Toy>
+</ArrayOfToy>
